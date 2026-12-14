@@ -1,0 +1,7 @@
+# Used by Streamlit Community Cloud and `pip install -r requirements.txt`
+streamlit
+tinyfish
+pandas
+matplotlib
+jinja2
+anthropic

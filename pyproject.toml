@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "india-price-tracker"
+version = "0.1.0"
+description = "Compare live prices on Indian electronics retailers using TinyFish web agents."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["tinyfish", "pandas"]
+
+[project.optional-dependencies]
+app = ["streamlit", "matplotlib", "jinja2"]
+ai = ["anthropic"]
+dev = ["pytest"]
+
+[project.scripts]
+price-tracker = "price_tracker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["price_tracker*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
