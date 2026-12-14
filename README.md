@@ -2,7 +2,7 @@
 
 Compare live prices for phones and laptops on **Amazon.in, Flipkart, Croma and Reliance Digital**, using [TinyFish](https://agent.tinyfish.ai) web agents. Results are shown in rupees (₹) in a comparison table, charts and a CSV, with an optional Claude-written summary.
 
-It is a **personal price-comparison tool**: it reads publicly displayed prices and shows them to you. It does not set prices or share data with sellers. Please read [docs/RESPONSIBLE_USE.md](docs/RESPONSIBLE_USE.md) before adapting it for anything beyond personal shopping research. It covers price fixing, algorithmic collusion, scraping terms of service, and the use of the stealth browser profile.
+This tool helps researchers and auditors compare prices across websites to check for price fixing, anomalous price changes, and statistics across all.
 
 ## Features
 
